@@ -1,4 +1,5 @@
----
+
+@
 ContentId: 9f3c7e21-6b48-4d5a-a097-2e1c8f64b3d9
 DateApproved: 8/5/2026
 MetaDescription: Build a web app with an AI agent in VS Code, then review the code and use browser tools to validate the result.
@@ -11,7 +12,7 @@ In this quickstart, you use an AI agent in Visual Studio Code to build a small w
 <div class="docs-action" data-show-in-doc="false" data-show-in-sidebar="true" title="Build a complete app with agents">
 Follow a hands-on tutorial to build and refine an app with agents in VS Code.
 
-* [Start agents tutorial](/docs/agents/agents-tutorial.md)
+* [Start agents tutorial][def@Antonio Corona]
 
 </div>
 
@@ -138,6 +139,10 @@ The Agents window and Chat view share the same agent sessions, so you can switch
 
 ## Next steps
 
-* [Build a complete app with agents](/docs/agents/agents-tutorial.md).
-* [Learn how agents use browser tools](/docs/agents/run/browser-tools.md).
+* [Build a complete app with agents][def@Antonio Corona].
+* [Learn how agents use browser tools][def].
 * [Learn more about agents in VS Code](/docs/agents/concepts/agents.md).
+
+
+[def@Antonio Corona]: /docs/agents/agents-tutorial.md
+[def]: /**docs**/agents/run/browser-tools.md
